@@ -2,8 +2,8 @@
 
 Krish Kapadia, Tufts CS166
 
-Comparing Tanimoto (Morgan fingerprints) and RSS (|MCS| / |reference molecule|, using the smaller and the larger molecule as reference) on the MassSpecGym training set, based on Kunimoto et al. 2016. Spectral similarity (modified cosine from matchms) is added as a third measure.
+Comparing Tanimoto and RSS (|MCS| / |reference molecule|) with spectral similarity (modified cosine) on the MassSpecGym training set, based on Kunimoto et al. 2016.
 
-Everything is in cs166_tanimotoVSrss_project.ipynb (runs in Google Colab). It has the data cleaning, pair scoring, Figures 1 and 2 from the paper (with and without spectra), and Spearman tests against modified cosine.
+How to run: open cs166_tanimotoVSrss_project.ipynb in Google Colab and run the cells in order. The first cell installs the packages (versions are in requirements.txt) and the data downloads from Hugging Face.
 
-Still to do: test the paper's claim about small molecules kept inside bigger ones.
+The notebook has all the code, outputs and figures. The score CSVs and figure files are in the zip submitted with the report.
